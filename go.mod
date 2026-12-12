@@ -1,6 +1,6 @@
 module github.com/u1aryz/go-work
 
-go 1.27.4
+go 1.27.5
 
 require github.com/k0kubun/pp v3.0.1+incompatible
 
